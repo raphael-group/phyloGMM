@@ -222,7 +222,3 @@ Run `build/run_phylo_gmm` without arguments for the full list.
 ## Contact
 
 Please open an issue on GitHub for questions or bug reports.
-
-## License
-
-TODO
